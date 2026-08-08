@@ -1,0 +1,16 @@
+{
+  "name": "idle-game-mvp",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "engine",
+    "game",
+    "balance-app"
+  ],
+  "scripts": {
+    "build:engine": "npm run build -w engine",
+    "dev:game": "npm run build:engine && npm run dev -w game",
+    "dev:balance": "npm run build:engine && npm run dev -w balance-app",
+    "test:engine": "npm run test -w engine"
+  }
+}
